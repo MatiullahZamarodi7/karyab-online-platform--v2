@@ -1,0 +1,13 @@
+AddDefaultCharset UTF-8
+Options +FollowSymLinks -MultiViews
+
+RewriteEngine On
+
+# قانون برای single_page
+RewriteRule ^job/(.+)$ tpl/singles/single_page.php?job=$1 [L,QSA,NE,B]
+
+# قانون برای about-tpl.php  
+RewriteRule ^about/(.+)$ tpl/about-tpl.php?page=$1 [L,QSA,NE,B]
+
+# قانون برای contact-tpl.php
+RewriteRule ^contact/(.+)$ tpl/contact-tpl.php?subject=$1 [L,QSA,NE,B]

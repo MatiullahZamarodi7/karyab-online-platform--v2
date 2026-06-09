@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>در حال تعمیر</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Tahoma", sans-serif;
+            background-color: #f2f2f2;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+        .container {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            color: #ff6b6b;
+        }
+        p {
+            font-size: 1.2em;
+            color: #555;
+        }
+        .loader {
+            margin: 30px auto 0;
+            border: 6px solid #f3f3f3;
+            border-top: 6px solid #ff6b6b;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>...در حال کار روی سایت</h1>
+        <p>!لطفاً بعداً مراجعه کنید. متشکریم</p>
+        <p> با احترام مدیر سایت: سید رفیع الله امینی</p>
+        <div class="loader"></div>
+    </div>
+</body>
+</html>

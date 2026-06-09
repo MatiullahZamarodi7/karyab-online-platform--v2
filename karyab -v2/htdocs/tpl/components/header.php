@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<!-- saved from url=(0027)https://tosinso.com/courses -->
+<html lang="fa" dir="ltr">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="preload" href="https://tosinso.com/fonts/Pinar-FD-Bold.woff2" as="font" type="font/woff2" crossorigin="">
+	<link rel="preload" href="https://tosinso.com/fonts/Pinar-FD-Regular.woff2" as="font" type="font/woff2"
+		crossorigin="">
+	<!-- <link rel="icon" href="/link/542689.png" type="image/x-icon"> -->
+	<link rel="stylesheet" href="<?php echo links ?>/single_page.css">
+	<link rel="stylesheet" href="boot code/boot.min.css">
+	<link rel="stylesheet" href="<?php echo links ?>/style-about.css">
+	<link rel="icon" href="../links/img_of_about/karyab-logoSmall.png">
+	<style>
+		@font-face {
+			font-family: Shabnam;
+			src: url('links/Shabnam.ttf') format('truetype');
+		}
+
+		* {
+			font-family: Shabnam !important;
+		}
+	</style>
+
+	<!-- add font here for tow pages about and contact -->
+	<!-- <style>
+		*{
+			font-family: sans-serif;
+		}
+	</style> -->
+
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<!-- Google tag (gtag.js) -->
+	<script async="" src="<?php echo links ?>/js"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag() { dataLayer.push(arguments); }
+		gtag('js', new Date());
+
+		gtag('config', 'G-CDJL3PC8YM');
+	</script>
+
+
+	<script src="<?php echo links ?>/widget.js.download" async=""></script>
+
+
+	<link rel="stylesheet" href="<?php echo links ?>/site.bundle.css">
+	<link rel="stylesheet" href="<?php echo links ?>/discount-banner.css">
+
+
+	<script>
+		(function () {
+			var spritePath = '/images/tosinso-sprite.svg';
+			if (document.querySelector('svg[data-injected-sprite="true"]')) { return; }
+			fetch(spritePath)
+				.then(function (response) { return response.ok ? response.text() : null; })
+				.then(function (svgContent) {
+					if (svgContent) {
+						var div = document.createElement('div');
+						div.innerHTML = svgContent.replace('<svg', '<svg data-injected-sprite="true"');
+						document.body.insertBefore(div.firstChild, document.body.firstChild);
+					}
+				})
+				.catch(function (error) { console.error('Error fetching SVG sprite:', error); });
+		})();
+	</script>
+
+
+	<meta name="description"
+		content="دوره های آموزش شبکه، برنامه نویسی، بانک های اطلاعاتی، وب و ... با برترین مدرسین ایران به همراه پشتیبانی و صدور مدرک">
+	<link rel="stylesheet" href="<?php echo links ?>/pagination.css">
+	<link rel="stylesheet" href="<?php echo links ?>/course_all.css">
+	<link rel="stylesheet" href="<?php echo links ?>/course_category_landing.css">
+
+
+
+	<!-- about links -->
+	<link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+		integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous" />
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+	<link rel="icon" href="{% static 'PICO-LOGO-SHORT.png' %}" type="image/gif">
+</head>
+<!--
+USER STATE CONTROL:
+- To show the logged-in view, use class="user-logged-in"
+- To show the guest view, use class="user-guest"
+-->
+
+<body class="user-guest user-phone-unverified" data-phone-verified="false"><svg data-injected-sprite="true"
+		xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0; overflow: hidden;">
+		<symbol id="arrow-right" viewBox="0 0 640 640">
+			<path fill="currentColor"
+				d="M566.6 342.6C579.1 330.1 579.1 309.8 566.6 297.3L406.6 137.3C394.1 124.8 373.8 124.8 361.3 137.3C348.8 149.8 348.8 170.1 361.3 182.6L466.7 288L96 288C78.3 288 64 302.3 64 320C64 337.7 78.3 352 96 352L466.7 352L361.3 457.4C348.8 469.9 348.8 490.2 361.3 502.7C373.8 515.2 394.1 515.2 406.6 502.7L566.6 342.7z">
+			</path>
+		</symbol>
+		<symbol id="search" viewBox="0 0 640 640">
+			<path fill="currentColor"
+				d="M480 272C480 317.9 465.1 360.3 440 394.7L566.6 521.4C579.1 533.9 579.1 554.2 566.6 566.7C554.1 579.2 533.8 579.2 521.3 566.7L394.7 440C360.3 465.1 317.9 480 272 480C157.1 480 64 386.9 64 272C64 157.1 157.1 64 272 64C386.9 64 480 157.1 480 272zM272 416C351.5 416 416 351.5 416 272C416 192.5 351.5 128 272 128C192.5 128 128 192.5 128 272C128 351.5 192.5 416 272 416z">
+			</path>
+		</symbol>
+		<symbol id="home" viewBox="0 0 640 640">
+			<path fill="currentColor"
+				d="M341.8 72.6C329.5 61.2 310.5 61.2 298.3 72.6L74.3 280.6C64.7 289.6 61.5 303.5 66.3 315.7C71.1 327.9 82.8 336 96 336L112 336L112 512C112 547.3 140.7 576 176 576L464 576C499.3 576 528 547.3 528 512L528 336L544 336C557.2 336 569 327.9 573.8 315.7C578.6 303.5 575.4 289.5 565.8 280.6L341.8 72.6zM304 384L336 384C362.5 384 384 405.5 384 432L384 528L256 528L256 432C256 405.5 277.5 384 304 384z">
+			</path>
+		</symbol>
+		<symbol id="instagram" viewBox="0 0 640 640">
+			<path fill="currentColor"
+				d="M320.3 205C256.8 204.8 205.2 256.2 205 319.7C204.8 383.2 256.2 434.8 319.7 435C383.2 435.2 434.8 383.8 435 320.3C435.2 256.8 383.8 205.2 320.3 205zM319.7 245.4C360.9 245.2 394.4 278.5 394.6 319.7C394.8 360.9 361.5 394.4 320.3 394.6C279.1 394.8 245.6 361.5 245.4 320.3C245.2 279.1 278.5 245.6 319.7 245.4zM413.1 200.3C413.1 185.5 425.1 173.5 439.9 173.5C454.7 173.5 466.7 185.5 466.7 200.3C466.7 215.1 454.7 227.1 439.9 227.1C425.1 227.1 413.1 215.1 413.1 200.3zM542.8 227.5C541.1 191.6 532.9 159.8 506.6 133.6C480.4 107.4 448.6 99.2 412.7 97.4C375.7 95.3 264.8 95.3 227.8 97.4C192 99.1 160.2 107.3 133.9 133.5C107.6 159.7 99.5 191.5 97.7 227.4C95.6 264.4 95.6 375.3 97.7 412.3C99.4 448.2 107.6 480 133.9 506.2C160.2 532.4 191.9 540.6 227.8 542.4C264.8 544.5 375.7 544.5 412.7 542.4C448.6 540.7 480.4 532.5 506.6 506.2C532.8 480 541 448.2 542.8 412.3C544.9 375.3 544.9 264.5 542.8 227.5zM495 452C487.2 471.6 472.1 486.7 452.4 494.6C422.9 506.3 352.9 503.6 320.3 503.6C287.7 503.6 217.6 506.2 188.2 494.6C168.6 486.8 153.5 471.7 145.6 452C133.9 422.5 136.6 352.5 136.6 319.9C136.6 287.3 134 217.2 145.6 187.8C153.4 168.2 168.5 153.1 188.2 145.2C217.7 133.5 287.7 136.2 320.3 136.2C352.9 136.2 423 133.6 452.4 145.2C472 153 487.1 168.1 495 187.8C506.7 217.3 504 287.3 504 319.9C504 352.5 506.7 422.6 495 452z">
+			</path>
+		</symbol>
+		<symbol id="telegram-plane" viewBox="0 0 640 640">
+			<path fill="currentColor"
+				d="M320 72C183 72 72 183 72 320C72 457 183 568 320 568C457 568 568 457 568 320C568 183 457 72 320 72zM435 240.7C431.3 279.9 415.1 375.1 406.9 419C403.4 437.6 396.6 443.8 390 444.4C375.6 445.7 364.7 434.9 350.7 425.7C328.9 411.4 316.5 402.5 295.4 388.5C270.9 372.4 286.8 363.5 300.7 349C304.4 345.2 367.8 287.5 369 282.3C369.2 281.6 369.3 279.2 367.8 277.9C366.3 276.6 364.2 277.1 362.7 277.4C360.5 277.9 325.6 300.9 258.1 346.5C248.2 353.3 239.2 356.6 231.2 356.4C222.3 356.2 205.3 351.4 192.6 347.3C177.1 342.3 164.7 339.6 165.8 331C166.4 326.5 172.5 322 184.2 317.3C256.5 285.8 304.7 265 328.8 255C397.7 226.4 412 221.4 421.3 221.2C423.4 221.2 427.9 221.7 430.9 224.1C432.9 225.8 434.1 228.2 434.4 230.8C434.9 234 435 237.3 434.8 240.6z">
+			</path>
+		</symbol>
+		<symbol id="linkedin-in" viewBox="0 0 640 640">
+			<path fill="currentColor"
+				d="M196.3 512L103.4 512L103.4 212.9L196.3 212.9L196.3 512zM149.8 172.1C120.1 172.1 96 147.5 96 117.8C96 103.5 101.7 89.9 111.8 79.8C121.9 69.7 135.6 64 149.8 64C164 64 177.7 69.7 187.8 79.8C197.9 89.9 203.6 103.6 203.6 117.8C203.6 147.5 179.5 172.1 149.8 172.1zM543.9 512L451.2 512L451.2 366.4C451.2 331.7 450.5 287.2 402.9 287.2C354.6 287.2 347.2 324.9 347.2 363.9L347.2 512L254.4 512L254.4 212.9L343.5 212.9L343.5 253.7L344.8 253.7C357.2 230.2 387.5 205.4 432.7 205.4C526.7 205.4 544 267.3 544 347.7L544 512L543.9 512z">
+			</path>
+		</symbol>
+		<symbol id="percent" viewBox="0 0 640 640">
+			<path fill="currentColor"
+				d="M288 192C288 139 245 96 192 96C139 96 96 139 96 192C96 245 139 288 192 288C245 288 288 245 288 192zM544 448C544 395 501 352 448 352C395 352 352 395 352 448C352 501 395 544 448 544C501 544 544 501 544 448zM534.6 150.6C547.1 138.1 547.1 117.8 534.6 105.3C522.1 92.8 501.8 92.8 489.3 105.3L105.3 489.3C92.8 501.8 92.8 522.1 105.3 534.6C117.8 547.1 138.1 547.1 150.6 534.6L534.6 150.6z">
+			</path>
+		</symbol>
+		<symbol id="envelope" viewBox="0 0 640 640">
+			<path fill="currentColor"
+				d="M112 128C85.5 128 64 149.5 64 176C64 191.1 71.1 205.3 83.2 214.4L291.2 370.4C308.3 383.2 331.7 383.2 348.8 370.4L556.8 214.4C568.9 205.3 576 191.1 576 176C576 149.5 554.5 128 528 128L112 128zM64 260L64 448C64 483.3 92.7 512 128 512L512 512C547.3 512 576 483.3 576 448L576 260L377.6 408.8C343.5 434.4 296.5 434.4 262.4 408.8L64 260z">
+			</path>
+		</symbol>
+		<symbol id="phone-alt" viewBox="0 0 640 640">
+			<path fill="currentColor"
+				d="M415.8 89C423.6 70.2 444.2 60.1 463.9 65.5L469.4 67C534 84.6 589.2 147.2 573.1 223.4C536 398.4 398.3 536.1 223.3 573.2C147 589.4 84.5 534.1 66.9 469.5L65.4 464C60 444.3 70.1 423.7 88.9 415.9L186.2 375.4C202.7 368.5 221.8 373.3 233.2 387.2L271.8 434.4C342.1 399.5 398.6 341.1 431.1 269.5L387 233.4C373.1 222.1 368.4 203 375.2 186.4L415.8 89z">
+			</path>
+		</symbol>
+		<symbol id="facebook-f" viewBox="0 0 640 640">
+			<path fill="currentColor"
+				d="M240 363.3L240 576L356 576L356 363.3L442.5 363.3L460.5 265.5L356 265.5L356 230.9C356 179.2 376.3 159.4 428.7 159.4C445 159.4 458.1 159.8 465.7 160.6L465.7 71.9C451.4 68 416.4 64 396.2 64C289.3 64 240 114.5 240 223.4L240 265.5L174 265.5L174 363.3L240 363.3z">
+			</path>
+		</symbol>
+		<symbol id="twitter" viewBox="0 0 640 640">
+			<path fill="currentColor"
+				d="M523.4 215.7C523.7 220.2 523.7 224.8 523.7 229.3C523.7 368 418.1 527.9 225.1 527.9C165.6 527.9 110.4 510.7 64 480.8C72.4 481.8 80.6 482.1 89.3 482.1C138.4 482.1 183.5 465.5 219.6 437.3C173.5 436.3 134.8 406.1 121.5 364.5C128 365.5 134.5 366.1 141.3 366.1C150.7 366.1 160.1 364.8 168.9 362.5C120.8 352.8 84.8 310.5 84.8 259.5L84.8 258.2C98.8 266 115 270.9 132.2 271.5C103.9 252.7 85.4 220.5 85.4 184.1C85.4 164.6 90.6 146.7 99.7 131.1C151.4 194.8 229 236.4 316.1 240.9C314.5 233.1 313.5 225 313.5 216.9C313.5 159.1 360.3 112 418.4 112C448.6 112 475.9 124.7 495.1 145.1C518.8 140.6 541.6 131.8 561.7 119.8C553.9 144.2 537.3 164.6 515.6 177.6C536.7 175.3 557.2 169.5 576 161.4C561.7 182.2 543.8 200.7 523.4 215.7z">
+			</path>
+		</symbol>
+		<symbol id="bars" viewBox="0 0 640 640">
+			<path fill="currentColor"
+				d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z">
+			</path>
+		</symbol>
+		<symbol id="th-large" viewBox="0 0 640 640">
+			<path fill="currentColor"
+				d="M480 160L352 160L352 288L480 288L480 160zM544 288L544 480C544 515.3 515.3 544 480 544L160 544C124.7 544 96 515.3 96 480L96 160C96 124.7 124.7 96 160 96L480 96C515.3 96 544 124.7 544 160L544 288zM160 352L160 480L288 480L288 352L160 352zM288 288L288 160L160 160L160 288L288 288zM352 352L352 480L480 480L480 352L352 352z">
+			</path>
+		</symbol>
+		<symbol id="shopping-cart" viewBox="0 0 640 640">
+			<path fill="currentColor"
+				d="M24 48C10.7 48 0 58.7 0 72C0 85.3 10.7 96 24 96L69.3 96C73.2 96 76.5 98.8 77.2 102.6L129.3 388.9C135.5 423.1 165.3 448 200.1 448L456 448C469.3 448 480 437.3 480 424C480 410.7 469.3 400 456 400L200.1 400C188.5 400 178.6 391.7 176.5 380.3L171.4 352L475 352C505.8 352 532.2 330.1 537.9 299.8L568.9 133.9C572.6 114.2 557.5 96 537.4 96L124.7 96L124.3 94C119.5 67.4 96.3 48 69.2 48L24 48zM208 576C234.5 576 256 554.5 256 528C256 501.5 234.5 480 208 480C181.5 480 160 501.5 160 528C160 554.5 181.5 576 208 576zM432 576C458.5 576 480 554.5 480 528C480 501.5 458.5 480 432 480C405.5 480 384 501.5 384 528C384 554.5 405.5 576 432 576z">
+			</path>
+		</symbol>
+		<symbol id="user" viewBox="0 0 640 640">
+			<path fill="currentColor"
+				d="M320 312C386.3 312 440 258.3 440 192C440 125.7 386.3 72 320 72C253.7 72 200 125.7 200 192C200 258.3 253.7 312 320 312zM290.3 368C191.8 368 112 447.8 112 546.3C112 562.7 125.3 576 141.7 576L498.3 576C514.7 576 528 562.7 528 546.3C528 447.8 448.2 368 349.7 368L290.3 368z">
+			</path>
+		</symbol>
+		<symbol id="chevron-down" viewBox="0 0 640 640">
+			<path fill="currentColor"
+				d="M297.4 470.6C309.9 483.1 330.2 483.1 342.7 470.6L534.7 278.6C547.2 266.1 547.2 245.8 534.7 233.3C522.2 220.8 501.9 220.8 489.4 233.3L320 402.7L150.6 233.4C138.1 220.9 117.8 220.9 105.3 233.4C92.8 245.9 92.8 266.2 105.3 278.7L297.3 470.7z">
+			</path>
+		</symbol>
+		<symbol id="rocket" viewBox="0 0 640 640">
+			<path fill="currentColor"
+				d="M192 384L88.5 384C63.6 384 48.3 356.9 61.1 335.5L114 247.3C122.7 232.8 138.3 224 155.2 224L250.2 224C326.3 95.1 439.8 88.6 515.7 99.7C528.5 101.6 538.5 111.6 540.3 124.3C551.4 200.2 544.9 313.7 416 389.8L416 484.8C416 501.7 407.2 517.3 392.7 526L304.5 578.9C283.2 591.7 256 576.3 256 551.5L256 448C256 412.7 227.3 384 192 384L191.9 384zM464 224C464 197.5 442.5 176 416 176C389.5 176 368 197.5 368 224C368 250.5 389.5 272 416 272C442.5 272 464 250.5 464 224z">
+			</path>
+		</symbol>
+		<symbol id="youtube" viewBox="0 0 640 640">
+			<path fill="currentColor"
+				d="M581.7 188.1C575.5 164.4 556.9 145.8 533.4 139.5C490.9 128 320.1 128 320.1 128C320.1 128 149.3 128 106.7 139.5C83.2 145.8 64.7 164.4 58.4 188.1C47 231 47 320.4 47 320.4C47 320.4 47 409.8 58.4 452.7C64.7 476.3 83.2 494.2 106.7 500.5C149.3 512 320.1 512 320.1 512C320.1 512 490.9 512 533.5 500.5C557 494.2 575.5 476.3 581.8 452.7C593.2 409.8 593.2 320.4 593.2 320.4C593.2 320.4 593.2 231 581.8 188.1zM264.2 401.6L264.2 239.2L406.9 320.4L264.2 401.6z">
+			</path>
+		</symbol>
+		<symbol id="map-marker-alt" viewBox="0 0 640 640">
+			<path fill="currentColor"
+				d="M128 252.6C128 148.4 214 64 320 64C426 64 512 148.4 512 252.6C512 371.9 391.8 514.9 341.6 569.4C329.8 582.2 310.1 582.2 298.3 569.4C248.1 514.9 127.9 371.9 127.9 252.6zM320 320C355.3 320 384 291.3 384 256C384 220.7 355.3 192 320 192C284.7 192 256 220.7 256 256C256 291.3 284.7 320 320 320z">
+			</path>
+		</symbol>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<!-- Main Header Section -->
+		<header class="site-header">
+
+			<div class="main-header" id="main-header">
+				<div class="container">
+					<div class="main-header__left">
+
+						<!-- Mobile Nav Toggle -->
+						<button class="mobile-nav-toggle" aria-label="Open navigation menu">
+							<svg class="icon icon-bars" aria-hidden="true">
+								<use xlink:href="#bars"></use>
+							</svg>
+						</button>
+						<!-- Logo -->
+						<a href="" class="main-header__logo">
+							<img src="<?php echo links ?>/img_of_about/karyab-logo.png" alt="Tosinso Logo"
+								class="logo-large">
+							<!-- <img src="<?php echo links ?>/img_of_about/karyab-logoSmall.png"
+							alt="Tosinso Logo" class="logo-small" width="45"> -->
+						</a>
+
+
+						<!-- Main Navigation -->
+						<nav class="main-header__nav">
+							<ul>
+								<li><a href="<?php echo home_page ?>">خانه</a></li>
+								<li><a href="<?php echo go_another_page ?>/about-tpl.php">درباره</a></li>
+								<li><a href="<?php echo go_another_page ?>/contact-tpl.php">تماس</a></li>
+							</ul>
+						</nav>
+					</div>
+
+					<div class="main-header__right">
+
+						<!-- User Actions -->
+						<div class="main-header__actions">
+
+							<!-- Logged-in User Actions -->
+							<a id="notifications-popup-trigger" class="main-header__action-btn action-logged-in"
+								aria-label="Notifications">
+								<svg class="icon icon-bell" aria-hidden="true">
+									<use xlink:href="#bell"></use>
+								</svg>
+								<span class="badge" id="notifications-badge" style="display: none;"></span>
+							</a>
+
+							<!-- Guest User Actions -->
+							<a style="display: flex; justify-content: center; align-items: center;" href="<?php
+							if (!isset($_SESSION['phone'])) {
+								echo goToLogin;
+							} else {
+								echo goToLogout;
+							}
+							?>" class="btn btn-outline-primary">
+								<?php if (!isset($_SESSION['phone'])) { ?>
+									<span class="login-text">ورود/ثبت نام</span>
+								<?php } else { ?>
+									<span class="login-text">خروج</span>
+								<?php } ?>
+							</a>
+						</div>
+					</div>
+				</div>
+				<!-- Mobile Search Overlay -->
+				<div class="mobile-search-overlay">
+					<div class="search-wrapper">
+						<input type="text" placeholder="جستجو در دوره ها..." id="mobile-search-input">
+					</div>
+					<button class="close-search-btn" aria-label="Close search">×</button>
+				</div>
+			</div>
+			<!-- Placeholder to prevent content jump when header becomes sticky -->
+			<div class="header-placeholder" id="header-placeholder"></div>
+
+		</header>
+
+
+		<!-- Mega Menu HTML Structure -->
+		<div class="mega-menu" id="mega-menu-container">
+			<div class="mega-menu__sidebar" id="mega-menu-sidebar">
+				<!-- Category items will be injected by JS -->
+			</div>
+			<div class="mega-menu__content-wrapper">
+				<div class="mega-menu__content" id="mega-menu-content">
+					<!-- Content for the selected category will be injected by JS -->
+				</div>
+				<div class="mega-menu__featured-course" id="mega-menu-featured-course">
+					<!-- "Featured Course" content will be injected by JS -->
+				</div>
+			</div>
+		</div>
+
+		<!-- Mobile Navigation Sidebar -->
+		<div class="mobile-nav-overlay"></div>
+		<aside class="mobile-nav-sidebar">
+			<div class="mobile-nav__header">
+				<img src="<?php echo links ?>/img_of_about/karyab-logo.png" alt="Tosinso" class="logo-small">
+				<button class="mobile-nav__close-btn" aria-label="Close navigation menu">×</button>
+			</div>
+			<div class="mobile-nav__body">
+				<ul>
+					<li>
+
+					</li>
+					<li><a href="<?php echo home_page ?>">خانه</a></li>
+					<li><a href="<?php echo go_another_page ?>/about-tpl.php">درباره</a></li>
+					<li><a href="<?php echo go_another_page ?>/contact-tpl.php">تماس</a></li>
+				</ul>
+			
+				
+			</div>
+		</aside>
+
+		<!-- Shopping Cart Sidebar Container -->
+		<div id="cart-sidebar-container">
+			<!-- The cart sidebar will be dynamically rendered here by js/cart.js -->
+		</div>
